@@ -1,4 +1,7 @@
-package dev.sumana.portfolio.tag;
+package dev.sumana.portfolio.test;
+import dev.sumana.portfolio.entity.DocumentTag;
+import dev.sumana.portfolio.repository.DocumentTagRepository;
+import dev.sumana.portfolio.service.DocumentTagService;
 import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.*;
 import java.util.List;
