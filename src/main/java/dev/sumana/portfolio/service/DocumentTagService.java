@@ -1,5 +1,7 @@
-package dev.sumana.portfolio.tag;
+package dev.sumana.portfolio.service;
 import java.util.List;
+import dev.sumana.portfolio.entity.DocumentTag;
+import dev.sumana.portfolio.repository.DocumentTagRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
